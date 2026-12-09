@@ -29,7 +29,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  material_ui: ^1.11.0
+  material_ui: ^1.13.0
 
 dev_dependencies:
   # The "flutter_lints" package below contains a set of recommended lints to
